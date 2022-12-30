@@ -26,6 +26,8 @@ A command config has the following options:
 | -------- | ---- | --------- | ----------- |
 | `name` | `string` | Required | The name of the command. Used when registering command listeners and as the text the command line user will type to invoke this command. |
 | `description` | `string` | Required | A description of the command. Will be printed when help information is displayed, such as when the user runs `yourcli help <commandname>`. |
+| `longDescription` | `string` | Optional | A longer description of the command, only visible in full help text. If no long description is provided, falls back to the description. |
+| `syntaxHint` | `string` | Optional | An optional hint that appears in help text (like `"start <server_name>"`) which indicates to the user how to use this command properly. If not provided, falls back to an auto-generated hint. |
 | `flags` | `FlagConfig[]` | Optional | Defaults to an empty list. A set of flags only relevant to this command. These will be parsed during runtime if the command line user specifies this command. See the API docs on `Flag` for more information on `FlagConfig`. |
 | `allowArguments` | `boolean` | Optional | Defaults to false. If true, allows loose arguments to persist after flag parsing is complete. These loose arguments can be accessed with `Command::getArgs()`. Loose additional flags will still cause an error. |
 
