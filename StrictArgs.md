@@ -50,6 +50,18 @@ Registers an implementation of a `CommandListener` to listen for when the comman
 args.addCommandListener("start", (a) => new StartCommandListener(a));
 ```
 
+## Method: beforeCommand()
+
+`beforeCommand(callback: (args: StrictArgs) => void)`
+
+Registers a callback to be called _after_ parsing is complete but before command listeners are notified. Useful when setting up global data using global flags.
+
+```typescript
+args.beforeCommand((args) => {
+  // read things like args.globalFlags
+});
+```
+
 ## Method: getFlagValue()
 
 `getFlagValue(flagName: string): string`
