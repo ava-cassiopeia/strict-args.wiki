@@ -1,4 +1,4 @@
-**API for Version:** v0.2.0
+**API for Version:** v0.3.0
 
 StrictArgs is a NodeJS library intended to make the process of creating command line tools in NodeJS straightforward and end-user friendly.
 
